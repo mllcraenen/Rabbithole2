@@ -1,0 +1,30 @@
+{
+  "extensionDescription": {
+    "description": "Extension description",
+    "message": "Rabbithole volgt je surfgedrag zodat je alles kunt vinden wat je nodig hebt."
+  },
+  "extensionName": {
+    "description": "Extension name",
+    "message": "Rabbithole"
+  },
+  "toggleTheme": {
+    "message": "Thema wisselen"
+  },
+  "loading": {
+    "message": "Laden..."
+  },
+  "greeting": {
+    "description": "Greeting message",
+    "message": "Hallo, mijn naam is $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Jan Jansen"
+      }
+    }
+  },
+  "hello": {
+    "description": "Placeholder example",
+    "message": "Hallo $1"
+  }
+} 
